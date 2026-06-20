@@ -1,0 +1,15 @@
+[project]
+name = "db"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "felt>=0.2",
+    "flet>=0.84.0",
+]
+
+[tool.uv.workspace]
+members = [
+    "db_02_duckd",
+]

@@ -1,0 +1,1065 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "width": 2000,
+    "height": 2000,
+    "scrollTop": -1025,
+    "scrollLeft": -508.8726,
+    "zoomLevel": 0.76,
+    "show": 431,
+    "database": 16,
+    "databaseName": "Scent",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "relationshipOptimization": false,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "ignoreSaveSettings": 0
+  },
+  "doc": {
+    "tableIds": [
+      "77SNz6gY5fEE_Y4zqn2F5",
+      "yWLbF-6n_e5TAB65H6OFa",
+      "v1rV_PqOX5H6qA0Ligg9Q",
+      "iKlXdTqM4IQjIzVzWivWX",
+      "diX5I_vSV2MlgNSImagRV",
+      "pP-xPfijl5vCT4meLaCCz"
+    ],
+    "relationshipIds": [
+      "Z2jiQl0Le4mWQ_Rik-xTv",
+      "zETRe7nQPRxV3T8ebnKsH",
+      "Mq6dZ6nb_PMCV_wYgXlf1",
+      "2deXFgce5_eGo0Oyms-yj",
+      "oyf3FpgwxF2KhME5gie3V"
+    ],
+    "indexIds": [],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "GIgXeK0eaZaw0TWzyYrfa": {
+        "id": "GIgXeK0eaZaw0TWzyYrfa",
+        "name": "",
+        "comment": "",
+        "columnIds": [],
+        "seqColumnIds": [],
+        "ui": {
+          "x": 34,
+          "y": 58,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1779173059417,
+          "createAt": 1779173024159
+        }
+      },
+      "77SNz6gY5fEE_Y4zqn2F5": {
+        "id": "77SNz6gY5fEE_Y4zqn2F5",
+        "name": "Brand",
+        "comment": "",
+        "columnIds": [
+          "d8_54bcFNpH2MAl1g25q4",
+          "gqm8mqEq0v3YYy48lQtHy",
+          "wMmGAdaxIkMwywaYyt1ZK"
+        ],
+        "seqColumnIds": [
+          "d8_54bcFNpH2MAl1g25q4",
+          "gqm8mqEq0v3YYy48lQtHy",
+          "wMmGAdaxIkMwywaYyt1ZK",
+          "aCr8zkEWux-LauCyaZxdU"
+        ],
+        "ui": {
+          "x": 575.4699,
+          "y": 974.6333,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1779265266861,
+          "createAt": 1779173091559
+        }
+      },
+      "yWLbF-6n_e5TAB65H6OFa": {
+        "id": "yWLbF-6n_e5TAB65H6OFa",
+        "name": "Perfume",
+        "comment": "",
+        "columnIds": [
+          "2Z_3S3JWackhjeEt6niul",
+          "QMEFx0fgSyjTirfoCns1a",
+          "PddPR1vROovgvy9tEd8Am",
+          "5u2I8zyJGCWCOs7HXFlc6",
+          "GDBJO-S7lF6oXwwkKJXhk",
+          "CuB-hDdRtMrdCaks_ov6O"
+        ],
+        "seqColumnIds": [
+          "2Z_3S3JWackhjeEt6niul",
+          "QMEFx0fgSyjTirfoCns1a",
+          "PddPR1vROovgvy9tEd8Am",
+          "5u2I8zyJGCWCOs7HXFlc6",
+          "GDBJO-S7lF6oXwwkKJXhk",
+          "9g1g2JzuDvoqeFMLizJQw",
+          "CuB-hDdRtMrdCaks_ov6O"
+        ],
+        "ui": {
+          "x": 367.4065,
+          "y": 1173.5463,
+          "zIndex": 66,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1779265264921,
+          "createAt": 1779173983546
+        }
+      },
+      "G6jjUnDcM0CfBpOe9FrU8": {
+        "id": "G6jjUnDcM0CfBpOe9FrU8",
+        "name": "Note",
+        "comment": "",
+        "columnIds": [],
+        "seqColumnIds": [],
+        "ui": {
+          "x": 1553.8305,
+          "y": 1201.0578,
+          "zIndex": 135,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1779176849894,
+          "createAt": 1779174341317
+        }
+      },
+      "v1rV_PqOX5H6qA0Ligg9Q": {
+        "id": "v1rV_PqOX5H6qA0Ligg9Q",
+        "name": "Perfume_Note",
+        "comment": "",
+        "columnIds": [
+          "K6twNImLDlBNWC1vvQio4",
+          "3ZapuUqJFQiSEnWDjSzn8",
+          "hGoiq3ML3L8WsZIzVnKI-",
+          "5GfLZahknkJ6oF92o8gV6"
+        ],
+        "seqColumnIds": [
+          "K6twNImLDlBNWC1vvQio4",
+          "3ZapuUqJFQiSEnWDjSzn8",
+          "LTWFuHL8qgdsGHH1RXhFc",
+          "dyu7Dka8SE-ONpbkTfqtN",
+          "hGoiq3ML3L8WsZIzVnKI-",
+          "5GfLZahknkJ6oF92o8gV6"
+        ],
+        "ui": {
+          "x": 1156.6417,
+          "y": 1375.8427,
+          "zIndex": 142,
+          "widthName": 77,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1779178944519,
+          "createAt": 1779174359085
+        }
+      },
+      "pP-xPfijl5vCT4meLaCCz": {
+        "id": "pP-xPfijl5vCT4meLaCCz",
+        "name": "Note",
+        "comment": "",
+        "columnIds": [
+          "D86gD25S2AUiGpCgxAc0D",
+          "CarULLBLwgj88BQb96Jvk"
+        ],
+        "seqColumnIds": [
+          "D86gD25S2AUiGpCgxAc0D",
+          "CarULLBLwgj88BQb96Jvk",
+          "2ZX6t68n2a69TTK_lXo5_"
+        ],
+        "ui": {
+          "x": 605.1811,
+          "y": 1494.1859,
+          "zIndex": 158,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1779265264921,
+          "createAt": 1779175361584
+        }
+      },
+      "iKlXdTqM4IQjIzVzWivWX": {
+        "id": "iKlXdTqM4IQjIzVzWivWX",
+        "name": "Perfume_Brand",
+        "comment": "",
+        "columnIds": [
+          "fHU_LAA2bb5Ca207YqNv2",
+          "2_bn37gbfU9ZtuJPeLsfX",
+          "Vk-eesxdHPPCa7Uw1OBfZ"
+        ],
+        "seqColumnIds": [
+          "fHU_LAA2bb5Ca207YqNv2",
+          "2_bn37gbfU9ZtuJPeLsfX",
+          "tCYYRXZQipfOoAQN60H47",
+          "cz2CVpreQg0Ss-5XOoxrT",
+          "Vk-eesxdHPPCa7Uw1OBfZ"
+        ],
+        "ui": {
+          "x": 1189.0215,
+          "y": 1047.0635,
+          "zIndex": 161,
+          "widthName": 82,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1779247769846,
+          "createAt": 1779175365431
+        }
+      },
+      "diX5I_vSV2MlgNSImagRV": {
+        "id": "diX5I_vSV2MlgNSImagRV",
+        "name": "Review",
+        "comment": "",
+        "columnIds": [
+          "xaRIxVWNTR8owJLypkFoi",
+          "6RSqTlNWyAv8LK-YtyXRV",
+          "U1EsxIoRjIaIt38EzIJe-",
+          "5Cl6QYHE2udzMyRhe7M0l",
+          "aGraI73YjoPRe5hI__wZH"
+        ],
+        "seqColumnIds": [
+          "xaRIxVWNTR8owJLypkFoi",
+          "6RSqTlNWyAv8LK-YtyXRV",
+          "wkx81Q2E1pLJLcBmMYpuH",
+          "U1EsxIoRjIaIt38EzIJe-",
+          "5Cl6QYHE2udzMyRhe7M0l",
+          "aGraI73YjoPRe5hI__wZH"
+        ],
+        "ui": {
+          "x": 1195.9072,
+          "y": 1191.183,
+          "zIndex": 164,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1779247774197,
+          "createAt": 1779175369894
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "d8_54bcFNpH2MAl1g25q4": {
+        "id": "d8_54bcFNpH2MAl1g25q4",
+        "tableId": "77SNz6gY5fEE_Y4zqn2F5",
+        "name": "brand_id",
+        "comment": "브랜드의id",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247540490,
+          "createAt": 1779173130229
+        }
+      },
+      "gqm8mqEq0v3YYy48lQtHy": {
+        "id": "gqm8mqEq0v3YYy48lQtHy",
+        "tableId": "77SNz6gY5fEE_Y4zqn2F5",
+        "name": "brand_name",
+        "comment": "브랜드의 이름",
+        "dataType": "varchar",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 68,
+          "widthComment": 77,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247550511,
+          "createAt": 1779173134105
+        }
+      },
+      "wMmGAdaxIkMwywaYyt1ZK": {
+        "id": "wMmGAdaxIkMwywaYyt1ZK",
+        "tableId": "77SNz6gY5fEE_Y4zqn2F5",
+        "name": "country",
+        "comment": "브랜드의 국가",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 77,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247555332,
+          "createAt": 1779173134331
+        }
+      },
+      "aCr8zkEWux-LauCyaZxdU": {
+        "id": "aCr8zkEWux-LauCyaZxdU",
+        "tableId": "77SNz6gY5fEE_Y4zqn2F5",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779173134600,
+          "createAt": 1779173134600
+        }
+      },
+      "2Z_3S3JWackhjeEt6niul": {
+        "id": "2Z_3S3JWackhjeEt6niul",
+        "tableId": "yWLbF-6n_e5TAB65H6OFa",
+        "name": "perfume_id",
+        "comment": "향수 id",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 62,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247560986,
+          "createAt": 1779174315937
+        }
+      },
+      "QMEFx0fgSyjTirfoCns1a": {
+        "id": "QMEFx0fgSyjTirfoCns1a",
+        "tableId": "yWLbF-6n_e5TAB65H6OFa",
+        "name": "name",
+        "comment": "향수명",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247567784,
+          "createAt": 1779174316687
+        }
+      },
+      "K6twNImLDlBNWC1vvQio4": {
+        "id": "K6twNImLDlBNWC1vvQio4",
+        "tableId": "v1rV_PqOX5H6qA0Ligg9Q",
+        "name": "mapping_id",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 64,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247382996,
+          "createAt": 1779174607254
+        }
+      },
+      "LTWFuHL8qgdsGHH1RXhFc": {
+        "id": "LTWFuHL8qgdsGHH1RXhFc",
+        "tableId": "v1rV_PqOX5H6qA0Ligg9Q",
+        "name": "note_name",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 61,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779175654262,
+          "createAt": 1779174611790
+        }
+      },
+      "PddPR1vROovgvy9tEd8Am": {
+        "id": "PddPR1vROovgvy9tEd8Am",
+        "tableId": "yWLbF-6n_e5TAB65H6OFa",
+        "name": "type",
+        "comment": "향수분류(코롱,EDC,EDC,EDP,퍼퓸)",
+        "dataType": "varchar",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 181,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247634745,
+          "createAt": 1779175348895
+        }
+      },
+      "5u2I8zyJGCWCOs7HXFlc6": {
+        "id": "5u2I8zyJGCWCOs7HXFlc6",
+        "tableId": "yWLbF-6n_e5TAB65H6OFa",
+        "name": "price",
+        "comment": "krw단위(최저가 기준)",
+        "dataType": "int",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 115,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247656465,
+          "createAt": 1779175353956
+        }
+      },
+      "GDBJO-S7lF6oXwwkKJXhk": {
+        "id": "GDBJO-S7lF6oXwwkKJXhk",
+        "tableId": "yWLbF-6n_e5TAB65H6OFa",
+        "name": "possession_type",
+        "comment": "소지상태(본품,샘플,미보유)",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 88,
+          "widthComment": 146,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247689673,
+          "createAt": 1779175406171
+        }
+      },
+      "9g1g2JzuDvoqeFMLizJQw": {
+        "id": "9g1g2JzuDvoqeFMLizJQw",
+        "tableId": "yWLbF-6n_e5TAB65H6OFa",
+        "name": "rating",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779175493004,
+          "createAt": 1779175406613
+        }
+      },
+      "CuB-hDdRtMrdCaks_ov6O": {
+        "id": "CuB-hDdRtMrdCaks_ov6O",
+        "tableId": "yWLbF-6n_e5TAB65H6OFa",
+        "name": "imagery_path",
+        "comment": "이미지 저장주소",
+        "dataType": "varchar(255)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 74,
+          "widthComment": 89,
+          "widthDataType": 67,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247696609,
+          "createAt": 1779175477758
+        }
+      },
+      "D86gD25S2AUiGpCgxAc0D": {
+        "id": "D86gD25S2AUiGpCgxAc0D",
+        "tableId": "pP-xPfijl5vCT4meLaCCz",
+        "name": "note_id",
+        "comment": "노트id",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247706177,
+          "createAt": 1779175583974
+        }
+      },
+      "CarULLBLwgj88BQb96Jvk": {
+        "id": "CarULLBLwgj88BQb96Jvk",
+        "tableId": "pP-xPfijl5vCT4meLaCCz",
+        "name": "note_name",
+        "comment": "노트이름",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 61,
+          "widthComment": 60,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247724696,
+          "createAt": 1779175584340
+        }
+      },
+      "dyu7Dka8SE-ONpbkTfqtN": {
+        "id": "dyu7Dka8SE-ONpbkTfqtN",
+        "tableId": "v1rV_PqOX5H6qA0Ligg9Q",
+        "name": "perfume_id",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 62,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779176747406,
+          "createAt": 1779176739558
+        }
+      },
+      "5GfLZahknkJ6oF92o8gV6": {
+        "id": "5GfLZahknkJ6oF92o8gV6",
+        "tableId": "v1rV_PqOX5H6qA0Ligg9Q",
+        "name": "classification",
+        "comment": "노트 위치(탑,미들,베이스)",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 69,
+          "widthComment": 138,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247751521,
+          "createAt": 1779176756492
+        }
+      },
+      "fHU_LAA2bb5Ca207YqNv2": {
+        "id": "fHU_LAA2bb5Ca207YqNv2",
+        "tableId": "iKlXdTqM4IQjIzVzWivWX",
+        "name": "mapping_id",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 64,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247371695,
+          "createAt": 1779176769751
+        }
+      },
+      "tCYYRXZQipfOoAQN60H47": {
+        "id": "tCYYRXZQipfOoAQN60H47",
+        "tableId": "iKlXdTqM4IQjIzVzWivWX",
+        "name": "perfume_id",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 62,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779176792731,
+          "createAt": 1779176770007
+        }
+      },
+      "cz2CVpreQg0Ss-5XOoxrT": {
+        "id": "cz2CVpreQg0Ss-5XOoxrT",
+        "tableId": "iKlXdTqM4IQjIzVzWivWX",
+        "name": "brand_id",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779176797419,
+          "createAt": 1779176770455
+        }
+      },
+      "xaRIxVWNTR8owJLypkFoi": {
+        "id": "xaRIxVWNTR8owJLypkFoi",
+        "tableId": "diX5I_vSV2MlgNSImagRV",
+        "name": "review_id",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247385945,
+          "createAt": 1779176828776
+        }
+      },
+      "wkx81Q2E1pLJLcBmMYpuH": {
+        "id": "wkx81Q2E1pLJLcBmMYpuH",
+        "tableId": "diX5I_vSV2MlgNSImagRV",
+        "name": "perfume_id",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 62,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779177203731,
+          "createAt": 1779176829024
+        }
+      },
+      "U1EsxIoRjIaIt38EzIJe-": {
+        "id": "U1EsxIoRjIaIt38EzIJe-",
+        "tableId": "diX5I_vSV2MlgNSImagRV",
+        "name": "author",
+        "comment": "평가자(본인,타인,인터넷)",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 134,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247789960,
+          "createAt": 1779176829285
+        }
+      },
+      "5Cl6QYHE2udzMyRhe7M0l": {
+        "id": "5Cl6QYHE2udzMyRhe7M0l",
+        "tableId": "diX5I_vSV2MlgNSImagRV",
+        "name": "rating",
+        "comment": "평점(1~10)",
+        "dataType": "int",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 61,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247798341,
+          "createAt": 1779176829765
+        }
+      },
+      "aGraI73YjoPRe5hI__wZH": {
+        "id": "aGraI73YjoPRe5hI__wZH",
+        "tableId": "diX5I_vSV2MlgNSImagRV",
+        "name": "comment",
+        "comment": "평가 50자 이하 한줄평",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 121,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247814256,
+          "createAt": 1779177228294
+        }
+      },
+      "2ZX6t68n2a69TTK_lXo5_": {
+        "id": "2ZX6t68n2a69TTK_lXo5_",
+        "tableId": "pP-xPfijl5vCT4meLaCCz",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779177259201,
+          "createAt": 1779177259201
+        }
+      },
+      "6RSqTlNWyAv8LK-YtyXRV": {
+        "id": "6RSqTlNWyAv8LK-YtyXRV",
+        "tableId": "diX5I_vSV2MlgNSImagRV",
+        "name": "perfume_id",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 3,
+          "widthName": 62,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247373677,
+          "createAt": 1779178787220
+        }
+      },
+      "2_bn37gbfU9ZtuJPeLsfX": {
+        "id": "2_bn37gbfU9ZtuJPeLsfX",
+        "tableId": "iKlXdTqM4IQjIzVzWivWX",
+        "name": "perfume_id",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 3,
+          "widthName": 62,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247373677,
+          "createAt": 1779178827113
+        }
+      },
+      "3ZapuUqJFQiSEnWDjSzn8": {
+        "id": "3ZapuUqJFQiSEnWDjSzn8",
+        "tableId": "v1rV_PqOX5H6qA0Ligg9Q",
+        "name": "perfume_id",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 3,
+          "widthName": 62,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247373677,
+          "createAt": 1779178856521
+        }
+      },
+      "hGoiq3ML3L8WsZIzVnKI-": {
+        "id": "hGoiq3ML3L8WsZIzVnKI-",
+        "tableId": "v1rV_PqOX5H6qA0Ligg9Q",
+        "name": "note_id",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 3,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779247381288,
+          "createAt": 1779178940858
+        }
+      },
+      "Vk-eesxdHPPCa7Uw1OBfZ": {
+        "id": "Vk-eesxdHPPCa7Uw1OBfZ",
+        "tableId": "iKlXdTqM4IQjIzVzWivWX",
+        "name": "brand_id",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 3,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1779178964707,
+          "createAt": 1779178958868
+        }
+      }
+    },
+    "relationshipEntities": {
+      "Z2jiQl0Le4mWQ_Rik-xTv": {
+        "id": "Z2jiQl0Le4mWQ_Rik-xTv",
+        "identification": true,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "yWLbF-6n_e5TAB65H6OFa",
+          "columnIds": [
+            "2Z_3S3JWackhjeEt6niul"
+          ],
+          "x": 888.4065,
+          "y": 1273.5463000000002,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "diX5I_vSV2MlgNSImagRV",
+          "columnIds": [
+            "6RSqTlNWyAv8LK-YtyXRV"
+          ],
+          "x": 1195.9072,
+          "y": 1279.183,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1779178787222,
+          "createAt": 1779178787222
+        }
+      },
+      "zETRe7nQPRxV3T8ebnKsH": {
+        "id": "zETRe7nQPRxV3T8ebnKsH",
+        "identification": true,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "yWLbF-6n_e5TAB65H6OFa",
+          "columnIds": [
+            "2Z_3S3JWackhjeEt6niul"
+          ],
+          "x": 888.4065,
+          "y": 1206.8796333333335,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "iKlXdTqM4IQjIzVzWivWX",
+          "columnIds": [
+            "2_bn37gbfU9ZtuJPeLsfX"
+          ],
+          "x": 1189.0215,
+          "y": 1143.0635,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1779178827113,
+          "createAt": 1779178827113
+        }
+      },
+      "Mq6dZ6nb_PMCV_wYgXlf1": {
+        "id": "Mq6dZ6nb_PMCV_wYgXlf1",
+        "identification": true,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "yWLbF-6n_e5TAB65H6OFa",
+          "columnIds": [
+            "2Z_3S3JWackhjeEt6niul"
+          ],
+          "x": 888.4065,
+          "y": 1340.212966666667,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "v1rV_PqOX5H6qA0Ligg9Q",
+          "columnIds": [
+            "3ZapuUqJFQiSEnWDjSzn8"
+          ],
+          "x": 1156.6417,
+          "y": 1413.8427,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1779178856521,
+          "createAt": 1779178856521
+        }
+      },
+      "2deXFgce5_eGo0Oyms-yj": {
+        "id": "2deXFgce5_eGo0Oyms-yj",
+        "identification": true,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "pP-xPfijl5vCT4meLaCCz",
+          "columnIds": [
+            "D86gD25S2AUiGpCgxAc0D"
+          ],
+          "x": 972.1811,
+          "y": 1546.1859,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "v1rV_PqOX5H6qA0Ligg9Q",
+          "columnIds": [
+            "hGoiq3ML3L8WsZIzVnKI-"
+          ],
+          "x": 1156.6417,
+          "y": 1489.8427,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1779178940859,
+          "createAt": 1779178940859
+        }
+      },
+      "oyf3FpgwxF2KhME5gie3V": {
+        "id": "oyf3FpgwxF2KhME5gie3V",
+        "identification": true,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "77SNz6gY5fEE_Y4zqn2F5",
+          "columnIds": [
+            "d8_54bcFNpH2MAl1g25q4"
+          ],
+          "x": 966.4699,
+          "y": 1038.6333,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "iKlXdTqM4IQjIzVzWivWX",
+          "columnIds": [
+            "Vk-eesxdHPPCa7Uw1OBfZ"
+          ],
+          "x": 1189.0215,
+          "y": 1079.0635,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1779178958869,
+          "createAt": 1779178958869
+        }
+      }
+    },
+    "indexEntities": {
+      "ZK-vkjQj3QXztajQ0jnbk": {
+        "id": "ZK-vkjQj3QXztajQ0jnbk",
+        "name": "",
+        "tableId": "yWLbF-6n_e5TAB65H6OFa",
+        "indexColumnIds": [],
+        "seqIndexColumnIds": [],
+        "unique": true,
+        "meta": {
+          "updateAt": 1779174685535,
+          "createAt": 1779174684901
+        }
+      },
+      "1TLz6IUGZBqk3g_bJosQP": {
+        "id": "1TLz6IUGZBqk3g_bJosQP",
+        "name": "",
+        "tableId": "yWLbF-6n_e5TAB65H6OFa",
+        "indexColumnIds": [],
+        "seqIndexColumnIds": [],
+        "unique": false,
+        "meta": {
+          "updateAt": 1779174687496,
+          "createAt": 1779174687496
+        }
+      }
+    },
+    "indexColumnEntities": {},
+    "memoEntities": {}
+  }
+}
